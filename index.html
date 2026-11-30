@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123c91">
+  <title>Apni Aawaz | Voice-first scheme guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">आ</div>
+    <div>
+      <h1>Apni Aawaz</h1>
+      <p>Your voice. Your language. Your access.</p>
+    </div>
+    <span class="beta-tag">Prototype</span>
+  </header>
+
+  <main class="shell">
+    <section class="welcome card">
+      <p class="eyebrow">VOICE-FIRST HELP DESK</p>
+      <h2>Government schemes, explained simply.</h2>
+      <p>Ask about eligibility, documents and scheme requirements in a language you are comfortable speaking.</p>
+      <div class="privacy-note">Demo prototype: do not enter Aadhaar numbers, bank details, passwords or other private information.</div>
+    </section>
+
+    <section class="card controls">
+      <label for="language">1. Choose your language</label>
+      <select id="language">
+        <option value="hi-IN">Hindi</option>
+        <option value="en-IN">English</option>
+        <option value="bn-IN">Bengali</option>
+        <option value="ta-IN">Tamil</option>
+        <option value="te-IN">Telugu</option>
+        <option value="mai-IN">Maithili (browser support may vary)</option>
+        <option value="hi-IN">Pahadi (Hindi fallback)</option>
+      </select>
+
+      <label for="question">2. Ask your question</label>
+      <textarea id="question" rows="3" placeholder="Example: Mujhe sarkari yojana ke documents ke baare mein bataiye."></textarea>
+      <div class="button-row">
+        <button id="micButton" class="button secondary" type="button">🎙 Speak</button>
+        <button id="askButton" class="button primary" type="button">Ask Apni Aawaz</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">Choose a language, then type or speak your question.</p>
+    </section>
+
+    <section class="card answer-card">
+      <div class="answer-heading">
+        <h2>Your answer</h2>
+        <button id="speakButton" class="button small secondary" type="button" disabled>🔊 Hear answer</button>
+      </div>
+      <div id="answer" class="answer" aria-live="polite">
+        Your answer will appear here. Try asking what documents are commonly requested for a government scheme.
+      </div>
+      <p class="disclaimer">Apni Aawaz is a prototype, not a government authority. Requirements differ by scheme and state. Always confirm details with the official department or service centre.</p>
+    </section>
+
+    <section class="card help-card">
+      <h2>Having trouble?</h2>
+      <ul>
+        <li>If speech is not recognised, move somewhere quieter or type your question.</li>
+        <li>If the internet is weak, use the text box. Voice recognition may require an internet connection.</li>
+        <li>If the answer is unclear, ask a shorter question or mention the scheme name.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Apni Aawaz · A voice-first access prototype</footer>
+  <script src="script.js"></script>
+</body>
+</html>

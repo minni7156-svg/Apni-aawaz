@@ -1,0 +1,22 @@
+APNI AAWAZ — 2 TO 3 MINUTE DEMO SCRIPT
+
+0:00–0:20 — Introduce the problem
+“Many waste pickers and informal workers we spoke with find it difficult to understand scheme eligibility, documents and requirements. In our small initial interview, 8 out of 10 people reported difficulties. This is an early sample, not a national estimate.”
+
+0:20–0:40 — Show the app
+“This is Apni Aawaz. A user chooses a language and can type or speak a question. The design prioritises voice and simple language.”
+
+0:40–1:30 — Demonstrate one flow
+Choose Hindi. Tap Speak and ask: “Sarkari yojana ke liye kaun se documents chahiye?”
+If microphone recognition does not work, type the same question.
+Tap Ask Apni Aawaz. Show the response explaining that requirements depend on the scheme and state.
+Tap Hear answer if speech synthesis is available.
+
+1:30–2:10 — Show failure handling
+Explain: “If speech is unclear, the user can retry or type. If the network is weak, the app displays a text fallback. Browser speech recognition may still need connectivity, so offline voice recognition is a future improvement.”
+
+2:10–2:40 — Explain impact and limits
+“Our next step is to test with more users and add verified scheme information. The prototype does not make official eligibility decisions. Users are directed to confirm requirements with the relevant government department.”
+
+2:40–3:00 — Close
+“Apni Aawaz aims to make important public information easier to ask for and understand, in the language people are comfortable using.”
